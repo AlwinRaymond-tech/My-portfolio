@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Alwin Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+</head>
+<body class="contact-page">
+  <nav class="navbar">
+    <h1 class="logo">ALWIN RAYMOND</h1>
+    <div class="nav-links">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="projects.html" class="nav-link">Projects</a>
+      <a href="contact.html" class="nav-link active">Contact</a>
+    </div>
+  </nav>
+
+  <main class="contact-main">
+    <div class="auth-wrapper contact-wrapper">
+      <div class="background-shape"></div>
+      <div class="secondary-shape"></div>
+
+      <div class="credentials-panel signin">
+        <h2 class="slide-element">Contact Me</h2>
+        
+        <form id="contactForm" action="https://formsubmit.co/alwinraym@gmail.com" method="post">
+          <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_template" value="table">
+          <div class="field-wrapper slide-element">
+            <input type="text" name="name" required />
+            <label>Your Name</label>
+            <i class="fa-solid fa-user"></i>
+          </div>
+
+          <div class="field-wrapper slide-element">
+            <input type="email" name="email" required />
+            <label>Your Email</label>
+            <i class="fa-solid fa-envelope"></i>
+          </div>
+
+          <div class="field-wrapper slide-element">
+            <input type="text" name="phone" pattern="[0-9]{10}" required />
+            <label>Mobile Number</label>
+            <i class="fa-solid fa-pen"></i>
+          </div>
+
+          <div class="field-wrapper message-wrapper slide-element">
+            <textarea name="message" rows="4" required></textarea>
+            <label>Your Message</label>
+            <i class="fa-solid fa-message"></i>
+          </div>
+
+          <div class="field-wrapper slide-element">
+            <button class="submit-button" type="submit">Send Message</button>
+          </div>
+          <p id="successmessage" style="display: none; margin-top: 20px; padding: 12px;border-radius: 10px;background: rgba(124, 58, 237,0.2); border: 1px solid #7c3aed;">Your information has been submitted successfully,thank you</p>
+        </form>
+      </div>
+
+      <div class="welcome-section signin">
+        <h2 class="slide-element">LET'S WORK<br />TOGETHER</h2>
+        <p class="slide-element">
+          Have an idea, project, or opportunity? Send me a message and let’s
+          build something smooth, modern, and memorable.
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
